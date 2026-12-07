@@ -11,7 +11,7 @@ description: >
 
 # Cover Creator CLI
 
-Proyecto: `/home/xeland314/workspace/active/cover-creator-cli` (comando `node bin/cc.mjs`, alias `cc`).
+Proyecto: `/home/xeland314/workspace/personal/media/cover-creator-cli` (comando `node bin/cc.mjs`, alias `cc`).
 Reutiliza `xeland314-portfolio/src/components/tools/covers/*`, así que el resultado es idéntico al del editor web.
 
 ## Flujo
